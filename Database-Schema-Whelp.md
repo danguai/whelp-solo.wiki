@@ -55,5 +55,6 @@
  | litterId | integer | not null, references `Litter` |
 
 
+![Screen Shot 2022-04-02 at 1 19 50 AM](https://user-images.githubusercontent.com/87240318/161367687-8c7e1fcc-667e-4dea-ae62-47d4cdeb3282.png)
 
 
