@@ -17,7 +17,6 @@
  | imageHeader | image | not null |
  | description | text | not null |
  | address | string | not null |
- | telephone | string | not null |
 
 ## `Puppy`
  | column name | data type | details | 
